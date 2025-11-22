@@ -1,0 +1,36 @@
+body {
+  margin: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.card {
+  box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.5s;
+  width: 400px;
+  padding: 20px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+
+  background: #dad7cd;
+  color: #344e41;
+  border-bottom: 10px solid #a3b18a;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  background: #cfcdbc;
+}
+
+
+
+.avatar {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.text {
+  display: block;
+  text-align: center;
+}
